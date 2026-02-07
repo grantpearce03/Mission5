@@ -1,0 +1,47 @@
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="text-center mb-4">
+    <h1 class="display-4">BYU Sports Tutoring</h1>
+    <p class="lead">Learn the game, know the players, love the Cougars.</p>
+</div>
+
+<div class="row g-4 align-items-start">
+    <div class="col-lg-6">
+        <img class="img-fluid rounded shadow-sm hero-photo"
+             src="~/images/byu-football.png"
+             alt="BYU football in action" />
+    </div>
+    <div class="col-lg-6">
+        <img class="img-fluid rounded shadow-sm hero-photo"
+             src="~/images/byu-basketball.png"
+             alt="BYU basketball in action" />
+    </div>
+</div>
+
+<div class="mt-4">
+    <p>
+        BYU sports are my favorite way to spend the fall and winter. I love following
+        Cougar football on Saturdays and keeping up with the energy of BYU basketball
+        through the season. There is nothing like watching a game at LaVell Edwards
+        Stadium or catching a big run in the Marriott Center.
+    </p>
+    <p>
+        My hobby is helping people understand how the sports work and who the players are.
+        I break down the rules, explain common strategies, and point out key roles on the
+        field or court so the action makes sense. If you are new to football or basketball,
+        I can help you feel confident and engaged while you watch.
+    </p>
+    <p>
+        I also like teaching the basics of playing the sports, from passing routes to
+        ball-handling and spacing. If you want a quick tutoring session before a game or a
+        deeper walkthrough of BYU sports, the pricing calculator can estimate your total.
+    </p>
+</div>
+
+<div class="mt-4">
+    <a class="btn btn-primary" asp-controller="Home" asp-action="Calculator">
+        Go to Pricing Calculator
+    </a>
+</div>
